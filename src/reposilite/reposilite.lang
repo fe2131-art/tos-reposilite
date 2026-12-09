@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Reposilite TOS 7 Docker application.
+# File name MUST be: reposilite.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite 是运行在您的 TerraMaster NAS 上的 Maven 仓库管理器，全部在单个容器内。基于官方 dzikoysk/reposilite 容器镜像打包（Apache-2.0）。管理员登录名为 admin，密钥在首次启动时随机生成，保存在应用数据文件夹的 data/.admin-token 中；请在仪表板控制台中创建您自己的令牌。默认情况下 releases 和 snapshots 仓库无需登录即可读取，private 仓库需要令牌。构件和设置保存在应用数据文件夹中，无需外部数据库。令牌通过明文 HTTP 传输：请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 158 MB。"
+
+[zh-hk]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite 是運行在您的 TerraMaster NAS 上的 Maven 儲存庫管理器，全部在單個容器內。基於官方 dzikoysk/reposilite 容器映像打包（Apache-2.0）。管理員登入名為 admin，密鑰在首次啟動時隨機產生，儲存在應用程式資料夾的 data/.admin-token 中；請在儀表板控制台中建立您自己的權杖。預設情況下 releases 和 snapshots 儲存庫無需登入即可讀取，private 儲存庫需要權杖。成品和設定儲存在應用程式資料夾中，無需外部資料庫。權杖透過明文 HTTP 傳輸：請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 158 MB。"
+
+[en-us]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite is a Maven repository manager on your TerraMaster NAS, in a single container. Packaged from the official dzikoysk/reposilite container image (Apache-2.0). The admin login is admin with a secret generated randomly on first start and saved in the app data folder as data/.admin-token; create your own tokens in the dashboard console. By default the releases and snapshots repositories can be read without login, while private needs a token. Artifacts and settings stay in the app data folder; no external database is needed. Tokens pass over plain HTTP: trusted LAN only, never expose it to the internet. First download about 158 MB."
+
+[ko-kr]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite는 TerraMaster NAS에서 단일 컨테이너로 실행되는 Maven 저장소 관리자입니다. 공식 dzikoysk/reposilite 컨테이너 이미지(Apache-2.0)로 패키징되었습니다. 관리자 로그인은 admin이며 비밀은 첫 시작 시 무작위로 생성되어 앱 데이터 폴더의 data/.admin-token에 저장됩니다. 대시보드 콘솔에서 자체 토큰을 만드십시오. 기본적으로 releases 및 snapshots 저장소는 로그인 없이 읽을 수 있고 private 저장소에는 토큰이 필요합니다. 아티팩트와 설정은 앱 데이터 폴더에 저장되며 외부 데이터베이스가 필요하지 않습니다. 토큰이 평문 HTTP로 전송되므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 158 MB입니다."
+
+[ja-jp]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite は TerraMaster NAS 上の単一コンテナで動く Maven リポジトリマネージャです。公式 dzikoysk/reposilite コンテナイメージ（Apache-2.0）でパッケージングされています。管理者ログインは admin で、シークレットは初回起動時にランダム生成され、アプリのデータフォルダ内の data/.admin-token に保存されます。ダッシュボードのコンソールで自分のトークンを作成してください。既定では releases と snapshots リポジトリはログインなしで読め、private にはトークンが必要です。成果物と設定はアプリのデータフォルダに保存され、外部データベースは不要です。トークンが平文 HTTP で流れるため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 158 MB です。"
+
+[de-de]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite ist ein Maven-Repository-Manager auf Ihrem TerraMaster NAS in einem einzigen Container. Gepackt aus dem offiziellen dzikoysk/reposilite-Container-Image (Apache-2.0). Die Admin-Anmeldung ist admin mit einem Geheimnis, das beim ersten Start zufällig erzeugt und im App-Datenordner als data/.admin-token gespeichert wird; erstellen Sie eigene Tokens in der Dashboard-Konsole. Standardmäßig können die Repositories releases und snapshots ohne Anmeldung gelesen werden, private braucht ein Token. Artefakte und Einstellungen bleiben im App-Datenordner; keine externe Datenbank nötig. Tokens laufen über unverschlüsseltes HTTP: nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Erster Download etwa 158 MB."
+
+[fr-fr]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite est un gestionnaire de dépôts Maven sur votre NAS TerraMaster, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle dzikoysk/reposilite (Apache-2.0). La connexion administrateur est admin, avec un secret généré aléatoirement au premier démarrage et enregistré dans le dossier de données de l'application sous data/.admin-token ; créez vos propres jetons dans la console du tableau de bord. Par défaut, les dépôts releases et snapshots sont lisibles sans connexion, tandis que private exige un jeton. Les artefacts et réglages restent dans le dossier de données ; aucune base externe n'est requise. Les jetons passent en HTTP en clair : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Premier téléchargement d'environ 158 Mo."
+
+[it-it]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite è un gestore di repository Maven sul tuo NAS TerraMaster, in un singolo container. Pacchettizzato dall'immagine container ufficiale dzikoysk/reposilite (Apache-2.0). L'accesso amministratore è admin, con un segreto generato casualmente al primo avvio e salvato nella cartella dati dell'app come data/.admin-token; crea i tuoi token nella console della dashboard. Per impostazione predefinita i repository releases e snapshots sono leggibili senza accesso, mentre private richiede un token. Artefatti e impostazioni restano nella cartella dati; non serve un database esterno. I token passano su HTTP in chiaro: solo LAN fidata, non esporlo mai a Internet. Primo download circa 158 MB."
+
+[es-es]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite es un gestor de repositorios Maven en tu NAS TerraMaster, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial dzikoysk/reposilite (Apache-2.0). El inicio de sesión de administrador es admin, con un secreto generado aleatoriamente en el primer arranque y guardado en la carpeta de datos de la app como data/.admin-token; crea tus propios tokens en la consola del panel. Por defecto, los repositorios releases y snapshots se pueden leer sin iniciar sesión, mientras que private necesita un token. Los artefactos y ajustes se quedan en la carpeta de datos; no se necesita una base de datos externa. Los tokens pasan por HTTP sin cifrar: solo en una LAN de confianza, nunca lo expongas a Internet. Primera descarga de unos 158 MB."
+
+[hu-hu]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "A Reposilite egy Maven-tárházkezelő a TerraMaster NAS-án, egyetlen konténerben. A hivatalos dzikoysk/reposilite konténerképből csomagolva (Apache-2.0). Az adminisztrátori bejelentkezés admin, a titok az első indításkor véletlenszerűen generálódik, és az alkalmazás adatmappájában data/.admin-token néven mentődik; hozzon létre saját tokeneket a műszerfal konzolján. Alapértelmezés szerint a releases és snapshots tárházak bejelentkezés nélkül olvashatók, a private tárházhoz token kell. Az artefaktumok és beállítások az alkalmazás adatmappájában maradnak; nincs szükség külső adatbázisra. A tokenek titkosítatlan HTTP-n haladnak: csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 158 MB."
+
+[pl-pl]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite to menedżer repozytoriów Maven na Twoim NAS-ie TerraMaster, w jednym kontenerze. Spakowane z oficjalnego obrazu kontenera dzikoysk/reposilite (Apache-2.0). Login administratora to admin, a sekret jest generowany losowo przy pierwszym uruchomieniu i zapisywany w folderze danych aplikacji jako data/.admin-token; utwórz własne tokeny w konsoli panelu. Domyślnie repozytoria releases i snapshots można czytać bez logowania, a private wymaga tokenu. Artefakty i ustawienia pozostają w folderze danych aplikacji; nie jest potrzebna zewnętrzna baza danych. Tokeny przechodzą przez zwykłe HTTP: tylko zaufana sieć LAN, nigdy nie wystawiaj na internet. Pierwsze pobranie około 158 MB."
+
+[tr-tr]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan bir Maven depo yöneticisidir. Resmi dzikoysk/reposilite kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0). Yönetici girişi admin olup gizli anahtar ilk başlatmada rastgele oluşturulur ve uygulama veri klasöründe data/.admin-token olarak kaydedilir; kendi belirteçlerinizi pano konsolunda oluşturun. Varsayılan olarak releases ve snapshots depoları giriş yapmadan okunabilir, private deposu belirteç gerektirir. Yapıtlar ve ayarlar uygulama veri klasöründe kalır; harici veritabanı gerekmez. Belirteçler düz HTTP üzerinden geçer: yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 158 MB."
+
+[ru-ru]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite — это менеджер репозиториев Maven на вашем NAS TerraMaster в одном контейнере. Упаковано из официального образа контейнера dzikoysk/reposilite (Apache-2.0). Вход администратора — admin, секрет генерируется случайно при первом запуске и сохраняется в папке данных приложения как data/.admin-token; создайте собственные токены в консоли панели управления. По умолчанию репозитории releases и snapshots можно читать без входа, а для private нужен токен. Артефакты и настройки хранятся в папке данных приложения; внешняя база данных не нужна. Токены передаются по обычному HTTP: только доверенная локальная сеть, никогда не открывайте доступ из интернета. Первая загрузка около 158 МБ."
+
+[pt-pt]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "O Reposilite é um gestor de repositórios Maven no seu NAS TerraMaster, num único contentor. Empacotado a partir da imagem de contentor oficial dzikoysk/reposilite (Apache-2.0). O início de sessão de administrador é admin, com um segredo gerado aleatoriamente no primeiro arranque e guardado na pasta de dados da aplicação como data/.admin-token; crie os seus próprios tokens na consola do painel. Por predefinição, os repositórios releases e snapshots podem ser lidos sem iniciar sessão, enquanto private precisa de um token. Os artefactos e definições ficam na pasta de dados da aplicação; não é necessária uma base de dados externa. Os tokens passam por HTTP simples: apenas numa LAN de confiança, nunca o exponha à internet. Primeira transferência de cerca de 158 MB."
+
+[cs-cz]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite je správce repozitářů Maven na vašem NAS TerraMaster v jediném kontejneru. Zabaleno z oficiálního obrazu kontejneru dzikoysk/reposilite (Apache-2.0). Přihlášení správce je admin, tajemství se při prvním spuštění vygeneruje náhodně a uloží se do datové složky aplikace jako data/.admin-token; vlastní tokeny si vytvořte v konzoli ovládacího panelu. Ve výchozím nastavení lze repozitáře releases a snapshots číst bez přihlášení, zatímco private vyžaduje token. Artefakty a nastavení zůstávají v datové složce aplikace; není potřeba externí databáze. Tokeny procházejí přes prosté HTTP: pouze důvěryhodná LAN, nikdy nevystavujte internetu. První stažení asi 158 MB."
+
+[da-dk]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite er en Maven-repositorymanager på din TerraMaster NAS i én container. Pakket fra det officielle dzikoysk/reposilite-containerimage (Apache-2.0). Administratorlogin er admin med en hemmelighed, der genereres tilfældigt ved første start og gemmes i appens datamappe som data/.admin-token; opret dine egne tokens i dashboardkonsollen. Som standard kan repositories releases og snapshots læses uden login, mens private kræver et token. Artefakter og indstillinger bliver i appens datamappe; ingen ekstern database er nødvendig. Tokens sendes over almindelig HTTP: kun på et betroet LAN, udsæt det aldrig for internettet. Første download ca. 158 MB."
+
+[nl-nl]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite is een Maven-repositorybeheerder op uw TerraMaster NAS, in één container. Verpakt vanuit de officiële dzikoysk/reposilite-containerimage (Apache-2.0). De beheerderslogin is admin, met een geheim dat bij de eerste start willekeurig wordt gegenereerd en in de app-datamap wordt opgeslagen als data/.admin-token; maak uw eigen tokens in de dashboardconsole. Standaard kunnen de repositories releases en snapshots zonder login worden gelezen, terwijl private een token vereist. Artefacten en instellingen blijven in de app-datamap; geen externe database nodig. Tokens gaan over gewoon HTTP: alleen op een vertrouwd LAN, stel het nooit bloot aan internet. Eerste download ongeveer 158 MB."
+
+[nb-no]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite er en Maven-repositorybehandler på din TerraMaster NAS, i én container. Pakket fra det offisielle dzikoysk/reposilite-containerbildet (Apache-2.0). Administratorinnloggingen er admin, med en hemmelighet som genereres tilfeldig ved første oppstart og lagres i appens datamappe som data/.admin-token; opprett dine egne tokens i dashbordkonsollen. Som standard kan repositoryene releases og snapshots leses uten innlogging, mens private krever et token. Artefakter og innstillinger blir i appens datamappe; ingen ekstern database er nødvendig. Tokens sendes over vanlig HTTP: kun på et pålitelig LAN, aldri eksponer det for internett. Første nedlasting ca. 158 MB."
+
+[sv-se]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite är en Maven-repositoryhanterare på din TerraMaster NAS, i en enda container. Paketerad från den officiella dzikoysk/reposilite-containerbilden (Apache-2.0). Administratörsinloggningen är admin, med en hemlighet som genereras slumpmässigt vid första starten och sparas i appens datamapp som data/.admin-token; skapa dina egna tokens i dashboardkonsolen. Som standard kan repositoryna releases och snapshots läsas utan inloggning, medan private kräver en token. Artefakter och inställningar stannar i appens datamapp; ingen extern databas behövs. Tokens passerar över vanlig HTTP: endast på ett betrott LAN, exponera det aldrig för internet. Första nedladdningen cirka 158 MB."
+
+[el-gr]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Το Reposilite είναι διαχειριστής αποθετηρίων Maven στο NAS TerraMaster σας, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ dzikoysk/reposilite (Apache-2.0). Η σύνδεση διαχειριστή είναι admin, με μυστικό που δημιουργείται τυχαία κατά την πρώτη εκκίνηση και αποθηκεύεται στον φάκελο δεδομένων της εφαρμογής ως data/.admin-token· δημιουργήστε τα δικά σας διακριτικά στην κονσόλα του πίνακα ελέγχου. Από προεπιλογή τα αποθετήρια releases και snapshots διαβάζονται χωρίς σύνδεση, ενώ το private χρειάζεται διακριτικό. Τα τεχνουργήματα και οι ρυθμίσεις μένουν στον φάκελο δεδομένων· δεν χρειάζεται εξωτερική βάση δεδομένων. Τα διακριτικά περνούν μέσω απλού HTTP: μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 158 MB."
+
+[ro-ro]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite este un manager de depozite Maven pe NAS-ul dvs. TerraMaster, într-un singur container. Împachetat din imaginea oficială de container dzikoysk/reposilite (Apache-2.0). Autentificarea de administrator este admin, cu un secret generat aleatoriu la prima pornire și salvat în folderul de date al aplicației ca data/.admin-token; creați-vă propriile tokenuri în consola tabloului de bord. Implicit, depozitele releases și snapshots pot fi citite fără autentificare, în timp ce private necesită un token. Artefactele și setările rămân în folderul de date al aplicației; nu este necesară o bază de date externă. Tokenurile trec prin HTTP simplu: doar pe un LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare aproximativ 158 MB."
+
+[th-th]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite คือตัวจัดการที่เก็บ Maven บน TerraMaster NAS ของคุณ ในคอนเทนเนอร์เดียว แพ็กเกจจากอิมเมจคอนเทนเนอร์ทางการ dzikoysk/reposilite (Apache-2.0) การเข้าสู่ระบบผู้ดูแลคือ admin พร้อมความลับที่สร้างแบบสุ่มเมื่อเริ่มครั้งแรกและบันทึกไว้ในโฟลเดอร์ข้อมูลแอปเป็น data/.admin-token โปรดสร้างโทเค็นของคุณเองในคอนโซลแดชบอร์ด โดยค่าเริ่มต้นที่เก็บ releases และ snapshots อ่านได้โดยไม่ต้องเข้าสู่ระบบ ส่วน private ต้องใช้โทเค็น อาร์ติแฟกต์และการตั้งค่าอยู่ในโฟลเดอร์ข้อมูลแอป ไม่ต้องใช้ฐานข้อมูลภายนอก โทเค็นส่งผ่าน HTTP ธรรมดา: ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 158 MB"
+
+[vi-vn]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite là trình quản lý kho Maven trên NAS TerraMaster của bạn, trong một container duy nhất. Được đóng gói từ image container chính thức dzikoysk/reposilite (Apache-2.0). Đăng nhập quản trị là admin, với bí mật được tạo ngẫu nhiên khi khởi động lần đầu và lưu trong thư mục dữ liệu ứng dụng dưới dạng data/.admin-token; hãy tạo token của riêng bạn trong bảng điều khiển. Theo mặc định, các kho releases và snapshots có thể đọc mà không cần đăng nhập, trong khi private cần token. Artifact và cài đặt nằm trong thư mục dữ liệu ứng dụng; không cần cơ sở dữ liệu bên ngoài. Token truyền qua HTTP thường: chỉ dùng trên LAN đáng tin cậy, không bao giờ phơi bày ra internet. Lần tải đầu tiên khoảng 158 MB."
+
+[id-id]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite adalah pengelola repositori Maven di NAS TerraMaster Anda, dalam satu kontainer. Dikemas dari image kontainer resmi dzikoysk/reposilite (Apache-2.0). Login admin adalah admin, dengan rahasia yang dibuat secara acak pada awal pertama dan disimpan di folder data aplikasi sebagai data/.admin-token; buat token Anda sendiri di konsol dasbor. Secara default repositori releases dan snapshots dapat dibaca tanpa login, sedangkan private memerlukan token. Artefak dan pengaturan tetap di folder data aplikasi; tidak perlu basis data eksternal. Token melewati HTTP biasa: hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 158 MB."
+
+[ar-sa]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite هو مدير مستودعات Maven على NAS TerraMaster الخاص بك، في حاوية واحدة. مُعبأ من صورة الحاوية الرسمية dzikoysk/reposilite (Apache-2.0). تسجيل دخول المسؤول هو admin، مع سر يُنشأ عشوائيًا عند أول تشغيل ويُحفظ في مجلد بيانات التطبيق باسم data/.admin-token؛ أنشئ رموزك الخاصة في وحدة تحكم لوحة المعلومات. افتراضيًا يمكن قراءة مستودعي releases وsnapshots دون تسجيل دخول، بينما يحتاج private إلى رمز. تبقى القطع والإعدادات في مجلد بيانات التطبيق؛ لا حاجة لقاعدة بيانات خارجية. تمر الرموز عبر HTTP عادي: على شبكة محلية موثوقة فقط، ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 158 MB."
+
+[he-il]
+name = "Reposilite"
+auth = "__PUBLISHER__"
+descript = "Reposilite הוא מנהל מאגרי Maven ב-NAS TerraMaster שלך, במכולה אחת. ארוז מתמונת המכולה הרשמית dzikoysk/reposilite (Apache-2.0). כניסת המנהל היא admin, עם סוד שנוצר באקראי בהפעלה הראשונה ונשמר בתיקיית נתוני האפליקציה בשם data/.admin-token; צור אסימונים משלך בקונסולת לוח המחוונים. כברירת מחדל ניתן לקרוא את מאגרי releases ו-snapshots ללא כניסה, בעוד private דורש אסימון. החפצים וההגדרות נשארים בתיקיית נתוני האפליקציה; אין צורך במסד נתונים חיצוני. האסימונים עוברים ב-HTTP רגיל: רק ב-LAN מהימן, לעולם אל תחשוף אותו לאינטרנט. ההורדה הראשונה כ-158 MB."

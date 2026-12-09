@@ -1,0 +1,79 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Reposilite image (dzikoysk/reposilite
+    # on Docker Hub, the author's own image),
+    # version-pinned to 3.6.9 for amd64 and arm64
+    # (verified from the registry manifest list),
+    # not latest.
+    image: dzikoysk/reposilite:3.6.9
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /app/data is the image's declared data volume
+      # and Reposilite's working directory: the
+      # embedded database, configuration.cdn, the
+      # repositories (releases / snapshots / private)
+      # and the generated admin secret (.admin-token,
+      # see the entrypoint below) live there. Mounting
+      # the TOS data folder keeps them across restarts
+      # and upgrades. An empty folder is safe:
+      # Reposilite creates its configuration, database
+      # and default repositories on first start
+      # (verified live).
+      - /Volume1/DockerAppData/__APP_ID__/data:/app/data
+    # Repository port only (8080 inside the
+    # container): the dashboard, the REST API and
+    # the Maven endpoints are served from this one
+    # port.
+    ports:
+      - "18168:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # Reposilite has no first-run wizard: the first
+    # manager token is created with the --token
+    # startup parameter, and the official guide's
+    # example uses a known secret (admin:secret).
+    # Shipping a known secret would ship a fixed
+    # credential, so this entrypoint replaces it: on
+    # first start it generates a random secret, saves
+    # it as .admin-token in the TOS data folder
+    # (mode 600) and passes it as the temporary
+    # manager token admin:<secret>; on later starts
+    # it reuses that file, so editing .admin-token
+    # and restarting changes the admin secret. No
+    # credential is packaged. Log in as admin with
+    # that secret and create your own persistent
+    # tokens in the dashboard console (see the
+    # .lang, disclosed in all 26 languages). The
+    # image's own entrypoint is then exec'ed
+    # unchanged: as root it chowns /app to the
+    # reposilite user (uid/gid 977) and drops to it.
+    entrypoint: ["sh", "-c", "if [ ! -s /app/data/.admin-token ]; then head -c 18 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /app/data/.admin-token && chmod 600 /app/data/.admin-token; fi; export REPOSILITE_OPTS='--token admin:'$(cat /app/data/.admin-token); exec /app/entrypoint.sh"]
+    # By default the releases and snapshots
+    # repositories can be read without login, while
+    # private and all uploads/management need a
+    # token (verified live). Tokens pass over plain
+    # HTTP, so use it only on a trusted LAN and
+    # never expose it to the internet (see the
+    # .lang, disclosed in all 26 languages).
+    healthcheck:
+      # The image ships its own healthcheck (curl
+      # against the address file in the data folder);
+      # the compose probes the dashboard directly on
+      # the fixed port with the image's curl instead.
+      # Proxy variables are unset first so the probe
+      # always goes directly to loopback. Verified
+      # live: exit 0 against the running server,
+      # exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fsS -m 5 http://127.0.0.1:8080/ > /dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18168
+    protocol: http
