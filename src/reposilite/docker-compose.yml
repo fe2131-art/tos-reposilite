@@ -10,18 +10,25 @@ services:
     image: dzikoysk/reposilite:3.6.9
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image entrypoint chowns
+    # /app to the reposilite user (uid/gid 977) and
+    # drops to it; made explicit here. The TOS
+    # installer chowns the data folder to this user.
+    # Boot check must confirm the entrypoint tolerates
+    # running unprivileged (chown step).
+    user: "reposilite"
+    # /app/data is the image's declared data volume
+    # and Reposilite's working directory: the
+    # embedded database, configuration.cdn, the
+    # repositories (releases / snapshots / private)
+    # and the generated admin secret (.admin-token,
+    # see the entrypoint below) live there. Mounting
+    # the TOS data folder keeps them across restarts
+    # and upgrades. An empty folder is safe:
+    # Reposilite creates its configuration, database
+    # and default repositories on first start
+    # (verified live).
     volumes:
-      # /app/data is the image's declared data volume
-      # and Reposilite's working directory: the
-      # embedded database, configuration.cdn, the
-      # repositories (releases / snapshots / private)
-      # and the generated admin secret (.admin-token,
-      # see the entrypoint below) live there. Mounting
-      # the TOS data folder keeps them across restarts
-      # and upgrades. An empty folder is safe:
-      # Reposilite creates its configuration, database
-      # and default repositories on first start
-      # (verified live).
       - /Volume1/DockerAppData/__APP_ID__/data:/app/data
     # Repository port only (8080 inside the
     # container): the dashboard, the REST API and
@@ -31,6 +38,13 @@ services:
       - "18168:8080"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
+      # V1 rectification 2026-12-15: the dashboard checks
+      # maven.reposilite.com for a newer release when
+      # opened (default on); disabled here so the
+      # package makes no third-party calls by default.
+      # Verified against upstream v3.6.9 source
+      # (StatusFacade.kt / StatusPlugin.kt).
+      - JAVA_OPTS=-Dreposilite.status.remote-version-check=false
     # Reposilite has no first-run wizard: the first
     # manager token is created with the --token
     # startup parameter, and the official guide's
